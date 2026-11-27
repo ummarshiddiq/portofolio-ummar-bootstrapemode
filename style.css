@@ -1,9 +1,9 @@
 /* PENGATURAN DASAR */
 :root {
-  --dark: #101820;
+  --dark: #832c2c;
   --dark-soft: #17232e;
-  --orange: #ff8a3d;
-  --light: #1cb117;
+  --orange: #e7b719;
+  --light: #1a065f;
   --muted: #21b4ce;
 }
 
@@ -20,7 +20,7 @@ body {
 }
 
 .navbar {
-  background: rgba(16, 24, 32, 0.96);
+  background: rgba(23, 23, 24, 0.96);
   padding: 16px 0;
   border-bottom: 1px solid rgba(255,255,255,0.08);
 }
@@ -33,7 +33,7 @@ body {
 .navbar-brand span,
 .hero-section h1 span,
 .section-title span {
-  color: var(--orange);
+  color: var(--green);
 }
 
 .nav-link {
@@ -47,13 +47,13 @@ body {
 }
 
 .hero-section {
-  background: radial-gradient(circle at 85% 45%, #263746 0, var(--dark) 42%);
+  background: radial-gradient(circle at 85% 45%, #2d4357 0, var(--dark) 42%);
   padding-top: 70px;
 }
 
 .eyebrow {
-  color: var(--orange);
-  font-size: 12px;
+  color: var(--pink);
+  font-size: 16px;
   font-weight: bold;
   letter-spacing: 3px;
   margin-bottom: 16px;
@@ -66,7 +66,7 @@ body {
 }
 
 .hero-subtitle {
-  color: #072d80;
+  color: #9c07d6;
   font-size: clamp(18px, 2.5vw, 25px);
   margin-top: 18px;
 }
@@ -109,7 +109,7 @@ body {
   flex-direction: column;
   justify-content: center;
   align-items: center;
-  transform: rotate(2deg);
+  transform: rotate(0deg);
 }
 
 .initial {
@@ -126,8 +126,8 @@ body {
 }
 
 .profile-shape p {
-  color: #9304af;
-  font-size: 11px;
+  color: #af9004;
+  font-size: 25px;
   letter-spacing: 3px;
   margin-top: 25px;
 }
@@ -147,8 +147,8 @@ body {
 }
 
 .about-box {
-  background: var(--dark);
-  color: rgb(10, 93, 126);
+  background: var(--purple);
+  color: rgb(10, 126, 29);
   border-radius: 8px;
   padding: 30px;
   min-height: 220px;
@@ -167,7 +167,7 @@ body {
 
 .about-box p,
 .about-text {
-  color: #69747d;
+  color: #c80acf;
   line-height: 1.8;
 }
 
@@ -189,8 +189,8 @@ body {
 }
 
 .project-card {
-  background: #202e3a;
-  border: 1px solid rgba(255,255,255,0.08);
+  background: #0528c4;
+  border: 1px solid rgba(27, 5, 224, 0.89);
   border-radius: 8px;
   overflow: hidden;
   transition: transform 0.2s ease;
@@ -204,7 +204,7 @@ body {
   height: 180px;
   display: grid;
   place-items: center;
-  color: rgba(16,24,32,0.8);
+  color: rgba(11, 112, 212, 0.8);
   font-size: 58px;
   font-weight: 800;
 }
@@ -215,7 +215,7 @@ body {
 
 .project-type {
   color: var(--orange);
-  font-size: 11px;
+  font-size: 20px;
   font-weight: bold;
   letter-spacing: 2px;
 }
@@ -247,7 +247,7 @@ body {
 }
 
 .site-footer {
-  background: #0b1117;
+  background: #cf0505;
   color: #9eabb5;
   padding: 22px 0;
   font-size: 13px;
