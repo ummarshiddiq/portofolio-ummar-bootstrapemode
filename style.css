@@ -1,7 +1,7 @@
 /* PENGATURAN DASAR */
 :root {
   --dark: #832c2c;
-  --dark-soft: #17232e;
+  --dark-soft: #20303f;
   --orange: #e7b719;
   --light: #1a065f;
   --muted: #21b4ce;
@@ -20,7 +20,7 @@ body {
 }
 
 .navbar {
-  background: rgba(23, 23, 24, 0.96);
+  background: rgba(214, 92, 21, 0.96);
   padding: 16px 0;
   border-bottom: 1px solid rgba(255,255,255,0.08);
 }
@@ -242,7 +242,7 @@ body {
 }
 
 .contact-section .contact-text {
-  color: #69747d;
+  color: #62866b;
   margin: 18px 0 28px;
 }
 
