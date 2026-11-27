@@ -1,4 +1,4 @@
-PORTOFOLIO UMAR SHIDQQI
+Portofolio Ummar Shiddiq
 
 Isi folder:
 - index.html : struktur halaman website
